@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome Email</title>
+</head>
+
+<body style="margin:0; padding:20px; background-color:#f4f6f9; font-family:Arial,sans-serif;">
+
+    <div style="max-width:600px; margin:auto; background:#ffffff; border-radius:10px; overflow:hidden;">
+
+        <div style="background-color:#2563eb; padding:25px; text-align:center; color:white;">
+            <h1>Welcome, {{.Name}}!</h1>
+            <p>Email Dispatcher Notification</p>
+        </div>
+
+        <div style="padding:30px; color:#333333;">
+
+            <h2>Hello {{.Name}},</h2>
+
+            <p>
+                We are delighted to connect with you.
+                Thank you for being a part of our network.
+            </p>
+
+            <div style="background:#f0f5ff; padding:18px; border-radius:8px; margin:20px 0;">
+                <h3 style="color:#2563eb;">Recipient Details</h3>
+
+                <p><strong>Name:</strong> {{.Name}}</p>
+                <p><strong>Email:</strong> {{.Emailaddress}}</p>
+                <p><strong>Company:</strong> {{.Companyname}}</p>
+            </div>
+
+            <p>
+                Our Golang Email Dispatcher uses a concurrent worker pool
+                to process emails efficiently.
+            </p>
+
+            <p>
+                Best Regards,<br>
+                <strong>Email Dispatcher Team</strong>
+            </p>
+
+        </div>
+
+        <div style="background:#f4f6f9; padding:15px; text-align:center; color:#777; font-size:12px;">
+            <p>© 2026 Email Dispatcher Project. All rights reserved.</p>
+            <p>This is an automated test email.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
